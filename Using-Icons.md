@@ -12,3 +12,6 @@
 ![InstallerandUninstaller](https://raw.githubusercontent.com/SAP/macOS-icon-generator/main/readme_images/Installer_and_Uninstaller_Icon_Set.gif)
 
 5. Click on `Save Icon Set`.The Icons application will ask where you want to save the new graphics files to, then create the graphics files.
+
+
+Icons also supports command line use. For more information on this, please see the [Icons command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool) wiki page
