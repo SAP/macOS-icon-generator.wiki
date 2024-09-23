@@ -1,27 +1,27 @@
-### How to add you image to the _Icons_ app
+### How to add your image to the _Icons_ app
 
 
-1. Launch _Icons_
+1. Launch _Icons_.
 2. Drag the image, you want to create an icon from, into the _Icons_ application and drop it. You should see the following window:
 
 <img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="550">
 
-3. Now you an start customizing the icon to your liking
+3. Now you can start customizing the icon to your liking.
 
 
 
 ### How to add and customize an icon banner
 
 
-To add a banner to you icon, click the text box and enter a text. In the preview window on the left, the banner will be displayed automatically.
+To add a banner to your icon, click the text box and enter a text. In the preview window on the left, the banner will be displayed automatically.
 
 You have the following customization options:
 
-- **Position:** Choose from 6 different banner positions
-- **Margin:** Adjust the text size 
-- **Font:** Select a font
-- **Banner Color:** Choose a banner color
-- *Text Color:** Choose a text color
+- **Position:** Choose from 6 different banner positions.
+- **Margin:** Adjust the text size.
+- **Font:** Select a font.
+- **Banner Color:** Choose a banner color.
+- **Text Color:** Choose a text color.
 
 If you want to save a banner for future use, click on **Save Banner**. The saved banner then appears in the **Saved Banner** section.
 
@@ -54,7 +54,7 @@ In this window, you can adjust the Animation Duration as well as the Image Size.
 ### How to Save an Icon Set
 
 
-Once you customized the icon to your liking, click on **Save Icon Set** at the bottom right of the window. You should see the following window:
+Once you've customized the icon to your liking, click on **Save Icon Set** at the bottom right of the window. You should see the following window:
 
 <img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="550">
 
@@ -73,7 +73,7 @@ Click **Save** to save the Icon set. A folder containing the icons will be creat
 ### Creating an icon set using Quick Action
 
 
-If you want to create an icon set quickly, you can use the Quick Actions feature. Simply right-click you image > **Quick Actions** > **Make Icon Set**.
+If you want to create an icon set quickly, you can use the Quick Actions feature. Simply right-click your image > **Quick Actions** > **Make Icon Set**.
 
 <img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/QuickActionsIcons.png" width="400">
 
@@ -85,4 +85,4 @@ If you don't have the option **Make Icon Set**, follow the seps below:
 4. Now you should be able to create an icon set using Quick Actions.
 
 
-_Icons_ also supports command line use. For more information on this, please see the [Icons command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool) wiki page
+_Icons_ also supports command line use. For more information on this, please see the [Icons command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool) wiki page.
