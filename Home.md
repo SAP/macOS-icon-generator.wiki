@@ -5,5 +5,5 @@ Welcome to the Icons wiki! Please see the links below for assistance with the fo
 * [Installation](https://github.com/SAP/macOS-icon-generator/wiki/Installation)
 * [Uninstallation](https://github.com/SAP/macOS-icon-generator/wiki/Uninstallation)
 * [Using Icons](https://github.com/SAP/macOS-icon-generator/wiki/Using-Icons)
-* [Command line Tools](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool)
+* [Command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool)
 * [Frequently Asked Questions](https://github.com/SAP/macOS-icon-generator/wiki/Frequently-Asked-Questions)
