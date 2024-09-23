@@ -14,11 +14,11 @@ To add a banner to you icon, click the text box and enter a text. In the preview
 
 You have the following customization options:
 
--**Position:** Choose from 6 different banner positions
--**Margin:** Adjust the text size 
--**Font:** Select a font
--**Banner Color:** Choose a banner color
--*Text Color:** Choose a text color
+- **Position:** Choose from 6 different banner positions
+- **Margin:** Adjust the text size 
+- **Font:** Select a font
+- **Banner Color:** Choose a banner color
+- *Text Color:** Choose a text color
 
 If you want to save a banner for future use, click on **Save Banner**. The saved banner then appears in the **Saved Banner** section.
 
