@@ -1,4 +1,4 @@
-## **How to add you image to the _Icons_ app**
+### **How to add you image to the _Icons_ app**
 
 1. Launch _Icons_
 2. Drag the image, you want to create an icon from, into the _Icons_ application and drop it. You should see the following window:
