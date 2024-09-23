@@ -1,4 +1,4 @@
-1. Download Icons.
-2. Copy Icons to to the **Applications** folder on your Mac.
+1. Download _Icons_.
+2. When launching the application you should see the following window:
 
-![icons_installation](https://raw.githubusercontent.com/SAP/macOS-icon-generator/main/readme_images/install_icons_app_to_convenient_location.png)
+![icons_installation](readme_images/CreateUninstallIconWindow.png)
