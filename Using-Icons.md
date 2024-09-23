@@ -1,4 +1,14 @@
-1. Open the Icons application.
+**How to add you image to the _Icons_ app**
+
+1. Launch _Icons_
+2. Drag the image, you want to create an icon from, into the _Icons_ application and drop it. You should see the following window:
+
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="550">
+
+
+
+
+ Open the Icons application.
 2. Drag the desired application into the pane.
 
 ![IconsDragAndDrop](https://raw.githubusercontent.com/SAP/macOS-icon-generator/main/readme_images/Drag_and_Drop_Support_Install.gif)
