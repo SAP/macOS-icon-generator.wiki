@@ -5,23 +5,76 @@
 
 <img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="550">
 
+3. Now you an start customizing the icon to your liking
+
+
+**How to add and customize an icon banner**
+
+To add a banner to you icon, click the text box and enter a text. In the preview window on the left, the banner will be displayed automatically.
+
+You have the following customization options:
+
+**Position:** Choose from 6 different banner positions
+**Margin:** Adjust the text size 
+**Font:** Select a font
+**Banner Color:** Choose a banner color
+**Text Color:** Choose a text color
+
+If you want to save a banner for future use, click on **Save Banner**. The saved banner then appears in the **Saved Banner** section.
+
+<img src="(https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/SaveBannerWindow.png" width="550">
+
+To remove a saved banner, simply right-click the banner you want to delete and select **Remove**.
+
+**How to add an Overlay Image to your Icon**
+
+1. Go to **File** > **Add Overlay Image**. A new Finder window should open.
+2. Select the image you want to add as Overlay Image and click **Open**. You should see the following window:
+
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/WindowOverlayIcon.png" width="550">
+
+3. You can move the Overlay Image by clicking and dragging it to the desired position. To adjust the Overlay Image Size, use the slider at the bottom right of the window.
+
+**Customize the Uninstall icon**
+
+To customize the Uninstall icon, click on **Uninstall** at the top of the window. You should see the following window:
+
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/UninstallWindow.png" width="550">
+
+In this window, you can adjust the Animation Duration as well as the Image Size.
+
+**How to Save an Icon Set**
+
+Once you customized the icon to your liking, click on **Save Icon Set** at the bottom right of the window. You should see the following window:
+
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="550">
+
+In this window, you can select which Icons should be generated and where they are saved. Additionally, you can select the Output size. You can choose between the following sizes:
+
+- 64 x 64
+- 128 x 128
+- 256 x 256
+- 512 x 512
+- 1024 x 1024
+
+Click **Save** to save the Icon set. A folder containing the icons will be created.
+
+
+Creating
 
 
 
- Open the Icons application.
-2. Drag the desired application into the pane.
 
-![IconsDragAndDrop](https://raw.githubusercontent.com/SAP/macOS-icon-generator/main/readme_images/Drag_and_Drop_Support_Install.gif)
 
-3. Set the desired graphic size in pixels.
 
-![IconsDragAndDrop](https://raw.githubusercontent.com/SAP/macOS-icon-generator/main/readme_images/select_image_size.png)
 
-4. You can adjust the animation speed and the image size.
 
-![InstallerandUninstaller](https://raw.githubusercontent.com/SAP/macOS-icon-generator/main/readme_images/Installer_and_Uninstaller_Icon_Set.gif)
 
-5. Click on `Save Icon Set`.The Icons application will ask where you want to save the new graphics files to, then create the graphics files.
 
+
+
+
+
+ 
 
 Icons also supports command line use. For more information on this, please see the [Icons command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool) wiki page
