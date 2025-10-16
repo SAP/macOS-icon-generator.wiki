@@ -76,7 +76,7 @@ Click **Save** to save the Icon set. A folder containing the icons will be creat
 
 If you want to create an icon set quickly, you can use the Quick Actions feature. Simply right-click your image > **Quick Actions** > **Make Icon Set**.
 
-<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/QuickActionsIcons.png" width="400"><br/>
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/QuickActionsIcons.png" width="1032"><br/>
 <br/>
 
 If you don't have the option **Make Icon Set**, follow the seps below:
