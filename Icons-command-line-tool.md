@@ -1,3 +1,7 @@
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/icons_banner_github.png" width="879"><br/>
+
+<br/>
+
 _Icons_ supports command line use. To use the icons_cli command line tool, run 
 
 ```
