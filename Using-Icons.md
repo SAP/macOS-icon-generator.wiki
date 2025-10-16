@@ -81,6 +81,7 @@ If you want to create an icon set quickly, you can use the Quick Actions feature
 
 <img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/QuickActionsIcons.png" width="400">
 
+<br/>
 
 If you don't have the option **Make Icon Set**, follow the seps below:
 
