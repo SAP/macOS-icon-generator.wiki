@@ -10,6 +10,6 @@ Welcome to the _Icons_ wiki! Please see the links below for assistance with the 
 
 🗑️ [Uninstallation](https://github.com/SAP/macOS-icon-generator/wiki/Uninstallation)
 
-📚 [Using Icons](https://github.com/SAP/macOS-icon-generator/wiki/Using-Icons)
+📚 [Using _Icons_](https://github.com/SAP/macOS-icon-generator/wiki/Using-Icons)
 
 ⌨️ [Command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool)
