@@ -1,3 +1,7 @@
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/icons_banner_github.png" width="879"><br/>
+
+<br/>
+
 ### How to add your image to the _Icons_ app
 
 
