@@ -88,5 +88,4 @@ If you don't have the option **Make Icon Set**, follow the seps below:
 3. Enable **Make Icon Set**.
 4. Now you should be able to create an icon set using Quick Actions.
 
-
-_Icons_ also supports command line use. For more information on this, please see the [Icons command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool) wiki page.
+_Icons_ also supports command line use. For more information on this, please see the [_Icons_ command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool) wiki page.
