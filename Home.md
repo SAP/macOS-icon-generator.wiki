@@ -2,9 +2,14 @@
 
 <br/>
 
-Welcome to the Icons wiki! Please see the links below for assistance with the following topics:
+Welcome to the _Icons_ wiki! Please see the links below for assistance with the following topics:
 
-* [Installation](https://github.com/SAP/macOS-icon-generator/wiki/Installation)
-* [Uninstallation](https://github.com/SAP/macOS-icon-generator/wiki/Uninstallation)
-* [Using Icons](https://github.com/SAP/macOS-icon-generator/wiki/Using-Icons)
-* [Command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool)
+<br/>
+
+🛠️ [Installation](https://github.com/SAP/macOS-icon-generator/wiki/Installation)
+
+🗑️ [Uninstallation](https://github.com/SAP/macOS-icon-generator/wiki/Uninstallation)
+
+📚 [Using Icons](https://github.com/SAP/macOS-icon-generator/wiki/Using-Icons)
+
+⌨️ [Command line tool](https://github.com/SAP/macOS-icon-generator/wiki/Icons-command-line-tool)
