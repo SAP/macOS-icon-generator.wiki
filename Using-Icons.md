@@ -4,7 +4,6 @@
 
 ### How to add your image to the _Icons_ app
 
-
 1. Launch _Icons_.
 2. Drag the image or the application, you want to create an icon from, into the _Icons_ application and drop it. You should see the following window:
 
@@ -12,10 +11,9 @@
 
 3. Now you can start customizing the icon to your liking.
 
-
+<br/>
 
 ### How to add and customize an icon banner
-
 
 To add a banner to your icon, click the text box and enter a text. In the preview window on the left, the banner will be displayed automatically.
 
@@ -33,9 +31,9 @@ If you want to save a banner for future use, click on **Save Banner**. The saved
 
 To remove a saved banner, simply right-click the banner you want to delete and select **Remove**.
 
+<br/>
 
 ### How to add an Overlay Image to your Icon
-
 
 1. Go to **File** > **Add Overlay Image**. A new Finder window should open.
 2. Select the image you want to add as Overlay Image and click **Open**. You should see the following window:
@@ -44,9 +42,9 @@ To remove a saved banner, simply right-click the banner you want to delete and s
 
 3. You can move the Overlay Image by clicking and dragging it to the desired position. To adjust the Overlay Image Size, use the slider at the bottom right of the window.
 
+<br/>
 
 ### Customize the Uninstall icon
-
 
 To customize the Uninstall icon, click on **Uninstall** at the top of the window. You should see the following window:
 
@@ -54,9 +52,9 @@ To customize the Uninstall icon, click on **Uninstall** at the top of the window
 
 In this window, you can adjust the Animation Duration as well as the Image Size.
 
+<br/>
 
 ### How to Save an Icon Set
-
 
 Once you've customized the icon to your liking, click on **Save Icon Set** at the bottom right of the window. You should see the following window:
 
@@ -72,10 +70,9 @@ In this window, you can select which Icons should be generated and where they ar
 
 Click **Save** to save the Icon set. A folder containing the icons will be created.
 
+<br/>
 
-
-### Creating an icon set using Quick Action
-
+### Creating an icon set using a Finder Quick Action
 
 If you want to create an icon set quickly, you can use the Quick Actions feature. Simply right-click your image > **Quick Actions** > **Make Icon Set**.
 
