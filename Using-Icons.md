@@ -11,6 +11,12 @@
 
 3. Now, you can start customizing the icon however you like.
 
+>[!NOTE]
+>If you don't have an image to use as the basis for an icon, simply use _Icons'_ Image Playground feature to generate one for you.
+
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/ImagePlayground1.png" width="1343">
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/ImagePlayground2.png" width="1343">
+
 <br/>
 
 ## How to add and customize an icon banner
