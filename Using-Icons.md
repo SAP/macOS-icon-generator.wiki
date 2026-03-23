@@ -40,7 +40,9 @@ To customize the Uninstall icon, click on **Uninstall** at the top of the window
 
 <img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/UninstallWindow.png" width="1343">
 
-In this window, you can adjust the Animation Duration as well as the Image Size.
+In this window, you can adjust the animation duration as well as the image size. If you want to further customize the uninstall icon, you can set a custom delete badge in the app's settings. Once you've done this, additional options will appear that allow you to further customize the uninstall icon to suit your needs:
+
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/CustomDeleteBadge.png" width="1343">
 
 <br/>
 
