@@ -48,7 +48,7 @@ To remove a saved banner, simply right-click the banner you want to delete and s
 
 To customize the Uninstall icon, click on **Uninstall** at the top of the window. You should see the following window:
 
-<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/UninstallWindow.png" width="1021">
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/UninstallWindow.png" width="1343">
 
 In this window, you can adjust the Animation Duration as well as the Image Size.
 
@@ -58,7 +58,7 @@ In this window, you can adjust the Animation Duration as well as the Image Size.
 
 Once you've customized the icon to your liking, click on **Save Icon Set** at the bottom right of the window. You should see the following window:
 
-<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="1021">
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="1343">
 
 In this window, you can select which Icons should be generated and where they are saved. Additionally, you can select the Output size. You can choose between the following sizes:
 
