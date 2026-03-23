@@ -9,7 +9,7 @@
 
 <img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="1343">
 
-3. Now you can start customizing the icon to your liking.
+3. Now, you can start customizing the icon however you like.
 
 <br/>
 
