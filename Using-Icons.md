@@ -15,17 +15,7 @@
 
 ## How to add and customize an icon banner
 
-To add a banner to your icon, click the text box and enter a text. In the preview window on the left, the banner will be displayed automatically.
-
-You have the following customization options:
-
-- **Position:** Choose from 6 different banner positions.
-- **Margin:** Adjust the text size.
-- **Font:** Select a font.
-- **Banner Color:** Choose a banner color.
-- **Text Color:** Choose a text color.
-
-If you want to save a banner for future use, click on **Save Banner**. The saved banner then appears in the **Saved Banner** section.
+To add a banner to your icon, click the text box and enter a text. In the preview window on the left, the banner will be displayed automatically. If you want to save a banner for future use, click on **Save Banner**. The saved banner then appears in the **Saved Banner** section.
 
 <img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/SaveBannerWindow.png" width="1343">
 
