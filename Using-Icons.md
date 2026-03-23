@@ -27,7 +27,7 @@ You have the following customization options:
 
 If you want to save a banner for future use, click on **Save Banner**. The saved banner then appears in the **Saved Banner** section.
 
-<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/SaveBannerWindow.png" width="1021">
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/SaveBannerWindow.png" width="1343">
 
 To remove a saved banner, simply right-click the banner you want to delete and select **Remove**.
 
