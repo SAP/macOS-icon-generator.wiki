@@ -7,7 +7,7 @@
 1. Launch _Icons_.
 2. Drag the image or the application, you want to create an icon from, into the _Icons_ application and drop it. You should see the following window:
 
-<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="1021">
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/InstallIconWindowWithIcon.png" width="1343">
 
 3. Now you can start customizing the icon to your liking.
 
