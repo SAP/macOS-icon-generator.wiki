@@ -17,7 +17,7 @@ icons_cli -i <PathToApp> -o <PathToOutput>
 The command creates the same three default output files as the Quick Actions feature. Below you can find all commands you can use to customize your icons:
 
 
-<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/HelpIconsTerminal.png" width="832">
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/HelpIconsTerminal.png" width="972">
 
 To display the command menu in your terminal, enter the following command:
 ```
