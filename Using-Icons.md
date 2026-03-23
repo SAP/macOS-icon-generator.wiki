@@ -28,7 +28,7 @@ To remove a saved banner, simply right-click the banner you want to delete and s
 1. Go to **File** > **Add Overlay Image**. A new Finder window should open.
 2. Select the image you want to add as Overlay Image and click **Open**. You should see the following window:
 
-<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/WindowOverlayIcon.png" width="1021">
+<img src="https://github.com/SAP/macOS-icon-generator/blob/main/readme_images/WindowOverlayIcon.png" width="1343">
 
 3. You can move the Overlay Image by clicking and dragging it to the desired position. To adjust the Overlay Image Size, use the slider at the bottom right of the window.
 
